@@ -4,8 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <input type="text" id="to-do-input">
+    <section>
+        <h1>TO-DO LIST (Nissi's Version)</h1>
+        <article>Write your task details below and press enter!</article>
+        <hr>
+            <input type="text" name="title" id="task-name" placeholder="Title"><br>
+
+            <input type="text" name="task-details" id="task-info" placeholder="Your task here..."><br>
+
+            <label for="task-due-date">Select your due date and time:</label><br>
+            <input type="date" name="task-date" id="task-due-date">
+            <input type="time" name="task-time" id="task-due-time"><br>
+
+            <button type="submit" onclick="createTask()">ENTER</button>
+        
+    </section>
+
+    <script src="/index.js"></script>
 </body>
 </html>

@@ -1,0 +1,281 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 190, 190);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+    text-align: center;
+}
+
+body section{
+    background-color: rgb(249, 132, 132);
+    width: 70vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 4vh;
+    margin: auto;
+    margin-top: 10vh;
+    border-radius: 4vw;
+}
+
+hr{
+    border: 0.005vh solid rgb(77, 22, 22);
+    margin: 6vh auto;
+    width: 60%;
+}
+
+p, article,label {
+    font-size: 1.5vw;
+    color: rgb(119, 34, 45);
+}
+
+input:not([type="checkbox"],.editable-date,.editable-time){
+    appearance: none;
+    width: 60%;
+    padding: 2vh;
+    border: hidden;
+    border-radius: 2vw;
+    background-color: rgb(255, 232, 236);
+    margin: 2vh auto;
+    text-align: center;
+    font-size: 1vw;
+    color: rgb(119, 34, 45);
+    transition: box-shadow 0.5s ease;
+}
+
+input:not(input[type="checkbox"],.editable-date,.editable-time):focus{
+    outline: none;
+    box-shadow: 0 0 2vw rgb(44, 9, 9);
+}
+
+input:not([type="checkbox"],.editable-date,.editable-time)::placeholder{
+    font-size: 1.5vw;
+}
+
+button{
+    appearance: none;
+    width: 60%;
+    padding: 2vh;
+    border: hidden;
+    border-radius: 2vw;
+    background-color: rgb(182, 68, 87);
+    margin: auto;
+    text-align: center;
+}
+
+h1{
+    font-size: 3vw;
+    color: rgb(114, 30, 30);
+    margin: 3vh auto;
+}
+
+input[type="checkbox"]{
+    accent-color: rgb(159, 54, 54);
+    background-color: rgb(142, 83, 83);
+    width: 4vw;
+    height: auto;
+    cursor: pointer;
+    display: inline-block;
+    outline: none;
+}
+
+div{
+    background-color: palevioletred;
+    width: 60vw;
+    height: 40vh;
+    margin: 5vh auto;
+    margin-bottom: 5vh;
+    padding: 3vh 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    border-radius: 4vw;
+
+}
+
+.top-box {
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    height: fit-content;
+    margin: 0 auto;
+    padding: 1vh;
+    background-color: rgb(208, 73, 95);
+}
+
+.top-box h2{
+    font-size: 4vw;
+    color: rgb(84, 18, 18);
+    width: fit-content;
+
+}
+
+div p{
+    margin: 1vh auto;
+    background-color: pink;
+    width: 80%;
+    padding: 1vh 0;
+    border: hidden;
+    border-radius: 2vw
+
+}
+
+
+.editable-date,.editable-time{
+    appearance: none;
+    border: none;
+    /* background-color: pink; */
+    color: black;
+    width: 50%;
+    font-size: 1vw;
+    text-align: center;
+}
+
+.due-stuff{
+    background-color: pink;
+    width: 80%;
+    padding: 1vh 0;
+    border: hidden;
+    border-radius: 2vw
+}
+
+@media screen and (max-width:500px) {
+
+    body{
+        overflow-y: visible;
+    }
+
+    body section{
+        width: 100%;
+        height: 100vh;
+        padding: 2vh;
+        margin-top: 0;
+        border-radius: 0;
+        justify-content: center;
+    }
+
+    hr{
+        margin: 3vh auto;
+        width: 80%;
+    }
+
+    input:not([type="checkbox"],.editable-date,.editable-time){
+        width: 80%;
+        padding: 1vh;
+        margin: 0.2vh auto;
+        text-align: center;
+        font-size: 4vw;
+    
+    }
+
+    button{
+        width: 60%;
+        padding: 1vh;
+        margin: 0 auto;
+        
+    }
+
+    h1{
+        font-size: 6vw;
+    }
+
+    p, article,label {
+
+        font-size: 5vw;
+        
+    }
+
+    div{
+        background-color: palevioletred;
+        width: 100%;
+        height: 50vh;
+        margin: 0;
+        margin-bottom: 0;
+        padding: 3vh 2vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        border-radius: 0;
+
+    }
+
+    .top-box h2{
+        font-size: 4vw;
+        margin: 0 auto;
+    }
+
+    div p{
+        margin: 1vh auto;
+    }
+
+    div small{
+        font-size: 4vw;
+    }
+
+    input[type="checkbox"]{
+        transform: scale(1.7);
+        cursor: pointer;
+        align-self:left;
+        display: inline-block;
+        position: relative;
+    }
+
+
+    .editable-date,.editable-time{
+        appearance: none;
+        border: none;
+        font-size: 3vw;
+        text-align: center;
+    }
+
+    .delete-task{
+        font-size: 4vw;
+        width: 50%;
+    }
+}
+
+@media screen and (max-width:900px) {
+
+    input:not([type="checkbox"],.editable-date,.editable-time){
+        
+        font-size: 1.7vw;
+    
+    }
+
+    h1{
+        font-size: 4vw;
+    }
+
+    p, article,label {
+
+        font-size: 2vw;
+        
+    }
+    
+    .top-box h2{
+        font-size: 2vw;
+        
+    }
+
+    div p{
+        font-size: 2.vw;
+    }
+
+    div small{
+        font-size: 1.2vw;
+    }
+
+    .editable-date,.editable-time{
+        font-size: 1.7vw;
+    }
+}
